@@ -1,9 +1,9 @@
 {
   "name": "Carlos Espinosa",
-  "role": "Product & Motion Designer",
-  "tagline": "Interfaces that move — and move people. A decade turning complex products into simple, living experiences.",
-  "email": "hello@example.com",
-  "phone": { "label": "+1 (202) 555-0142", "href": "tel:+12025550142" },
+  "role": "Diseño Animacion y Arte Digital",
+  "tagline": "Interfaces que conmueven y emocionan a las personas. Una década transformando productos complejos en experiencias sencillas y vívidas.",
+  "email": "carlos.a.espinosav@gmail.com",
+  "phone": { "label": "+52 55 22437269", "href": "tel:+52 5522437269" },
   "year": "2026",
   "nav": [
     { "label": "Home", "href": "/" },
